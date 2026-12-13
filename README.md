@@ -18,6 +18,8 @@
 
 **Céu Tropical** is a full-stack platform and **RESTful API** dedicated to Brazil's night skies, where people can explore and mark locations with low light pollution across the country. Built to celebrate and value our own skies, it combines a Spring Boot backend and an interactive map to encourage knowledge sharing, help people find stargazing spots away from urban chaos, and spark a discussion about the impact of artificial light on sky quality.
 
+![Demonstração do formulário](https://raw.githubusercontent.com/oopisani/ceu-tropical/main/assets/formulario_gif.gif)
+
 <details>
   <summary>Ler em Português (BR)</summary>
   <br>
