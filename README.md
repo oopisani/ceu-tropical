@@ -31,4 +31,4 @@
 
 - **RESTful & HATEOAS Backend:** Built with Java & Spring Boot (Richardson Maturity Level 3 via Spring HATEOAS), persisting geospatial observations in PostgreSQL with Flyway migrations.
 - **Validation & Security:** Brazil bounding-box coordinate validation, payload size limits, honeypot bot protection, input sanitization, and Bucket4j rate limiting.
-- **API Documentation:** Interactive endpoints documented via OpenAPI / Swagger UI.
+- **API Documentation:** Interactive endpoints documented via OpenAPI / Swagger UI ([Live documentation](https://astro-mapa-backend.clients.zenifra.com/swagger-ui/index.html)).
